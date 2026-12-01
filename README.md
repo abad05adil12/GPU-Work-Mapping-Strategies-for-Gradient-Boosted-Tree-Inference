@@ -7,7 +7,7 @@ Group ID: <D-XX>
 
 Members	        SAP ID 
 > Wahad Ahmed	7014 
-> Noraiz Zaman	7014 
+> Noraiz Zaman	70148863 
 > Al Abad Adil 70148954
    
 1. Overview: 
