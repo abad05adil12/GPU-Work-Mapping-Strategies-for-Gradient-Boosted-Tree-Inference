@@ -6,8 +6,8 @@ Section: D, Project: Health Analytics I
 Group ID: <D-XX>
 
 Members	        SAP ID 
-> Wahad Ahmed	7014 
-> Noraiz Zaman	7014 
+> Wahad Ahmed	70146990 
+> Noraiz Zaman	70148863 
 > Al Abad Adil 70148954
    
 1. Overview: 
