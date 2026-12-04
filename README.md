@@ -3,7 +3,7 @@ GPU Work-Mapping Strategies for Gradient-Boosted Tree Inference
 
 Course: Parallel and Distributed Computing (PDC), University of Lahore
 Section: D, Project: Health Analytics I
-Group ID: <D-XX>
+Group ID: <D-07>
 
 Members	        SAP ID 
 > Wahad Ahmed	70146990 
@@ -56,9 +56,8 @@ Graphs and results summary.
 Written findings.
 Run verification log.
 6. Dataset and cleaning:
-Dataset: <dataset name and source>
-Target: converted to binary 0/1 by the fixed rule <rule from dataset sheet>
-Size before cleaning: <rows> x <columns>; after cleaning: <rows> x <columns>
+Dataset: cardio vascular disease from kaggle.
+Target: converted to binary 0/1 by the fixed rule.
 
 Cleaning steps (each one is justified in the notebook comments):
 
@@ -78,7 +77,7 @@ The target column is never modified or used to build features. No rows are dropp
 
 Fill this section from your own run. Do not copy numbers from anywhere else.
 
-Model quality (test AUC): XGBoost <..>, LightGBM <..>, CatBoost <..>
+Model quality (test AUC): XGBoost = 0.8002, LightGBM = 0.7993, CatBoost = 0.7999 
 
 Correctness: all GPU outputs match the libraries: <True/False>
 
@@ -86,11 +85,9 @@ Graph 1: kernel time vs threads per block for each strategy.
 Graph 2: best time of each strategy per model and batch size.
 
 Model	Batch	Best strategy	Best threads/block	Kernel time (ms)
-<model>	1,024	<..>	<..>	<..>
-<model>	16,384	<..>	<..>	<..>
-<model>	262,144	<..>	<..>	<..>
-
-Discussion: <which strategy won at small vs large batches, and why>
+XgBoost	1,024	   rowtree         512               0.045 ms 
+LightBgm	16,384	rowtree	       64 	             0.045 ms
+CatBoost	262,144	 row            64                2.5 ms
 
 8. PDC concepts demonstrated
 
